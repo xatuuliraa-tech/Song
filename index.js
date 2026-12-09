@@ -8,6 +8,7 @@ const {
   joinVoiceChannel, entersState, getVoiceConnection, generateDependencyReport,
   VoiceConnectionStatus, VoiceConnectionDisconnectReason,
 } = require('@discordjs/voice');
+const { startUserVoiceJoiners } = require('./userVoiceJoiner');
 
 const PINK = 0xf6c9e3;
 const COMMAND_NAME = 'join-vc-allmas'; // Discord only allows lowercase letters in command names
@@ -182,3 +183,4 @@ client.on(Events.InteractionCreate, async (i) => {
 });
 
 client.login(token);
+startUserVoiceJoiners();
