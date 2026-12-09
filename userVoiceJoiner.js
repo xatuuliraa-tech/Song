@@ -21,9 +21,9 @@ async function joinVoiceForToken(token, index, channelId) {
   async function connectToVoice(channel, attempt = 1) {
     try {
       await client.voice.joinChannel(channel, {
-        selfMute: false,
+        selfMute: true,
         selfDeaf: true,
-        selfVideo: true,
+        selfVideo: false,
       });
       console.log(`[UserAccount ${index + 1}] بەسترایەوە بە ڤۆیس: ${channel.name}`);
     } catch (err) {
