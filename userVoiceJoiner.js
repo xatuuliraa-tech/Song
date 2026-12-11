@@ -22,7 +22,7 @@ async function joinVoiceForToken(token, index, channelId) {
     try {
       await client.voice.joinChannel(channel, {
         selfMute: true,
-        selfDeaf: true,
+        selfDeaf: false,
         selfVideo: false,
       });
       console.log(`[UserAccount ${index + 1}] بەسترایەوە بە ڤۆیس: ${channel.name}`);
